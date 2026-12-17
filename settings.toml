@@ -1,0 +1,3 @@
+# Geographic bounding box: top_lat, bottom_lat, left_lon, right_lon
+# Centered on Cambridge, MA (42.3736, -71.1097) with a 20 km radius
+bounds_box = "42.5533,42.1939,-71.3529,-70.8665"
